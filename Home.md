@@ -6,3 +6,6 @@ Welcome to the VM-Migration-With-Hardware-Acceleration wiki!
 
 
 [vAccel Installation ](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration))
+
+
+[ZCU 104 - Hardware Platform Creation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation)
