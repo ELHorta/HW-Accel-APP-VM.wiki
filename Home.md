@@ -9,3 +9,6 @@ Welcome to the VM-Migration-With-Hardware-Acceleration wiki!
 
 
 [ZCU 104 - Hardware Platform Creation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation)
+
+
+[ZCU 104 - Hardware Acceleration](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation)
