@@ -11,4 +11,4 @@ This tutorial is divided in five parts:
 
 [Hardware Acceleration](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Acceleration)
 
-[vAccel + Hardware Acceleration](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/vAccel---HW-Acceleration)
+[vAccel + Hardware Acceleration](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104----vAccel---HW-Acceleration)
