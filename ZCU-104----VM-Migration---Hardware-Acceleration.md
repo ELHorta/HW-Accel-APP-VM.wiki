@@ -1,6 +1,6 @@
 This tutorial is divided in five parts:
 
-[Ubuntu 22.04](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/AMD-Xilinx-ZCU-104---Ubuntu)
+[Ubuntu 22.04](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-AMD-Xilinx----Ubuntu)
 
 
 [vAccel Installation ](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration))
