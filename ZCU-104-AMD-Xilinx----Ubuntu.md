@@ -2,7 +2,9 @@ Create SD with etcher, from:
 
 
 Download this image (the actual image on Ubuntu website does not work):
-iot-limerick-zcu-classic-desktop-2204-x04-20220618-1.img.xz
+
+[ZCU 104 + Ubuntu 22.04](https://drive.google.com/file/d/1g7Jg-5Ato3a2RrceMUtkCQGb31-4OeyH/view?usp=share_link)
+
 
 Write the image to the SD Card using a tool such as Balena Etcher, Win32 Disk Imagert, etc,
 
