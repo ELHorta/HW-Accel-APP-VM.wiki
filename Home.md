@@ -12,7 +12,7 @@ The tutorial is divided into five parts:
 
 [vAccel Installation (No Hardware Acceleration)](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration))
 
-[Hardware Platform Creation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation)
+[Hardware Platform Creation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU104-Hardware-Platform)
 
 [Hardware Acceleration](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Acceleration)
 
