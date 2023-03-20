@@ -36,7 +36,24 @@ sudo snap install xlnx-config --classic
 ```
 
 
-Platform Deployment (SNAP)
+**Platform Deployment (SNAP)**
 
+This command verifies if the hardware platform is available for deployment:
 
+```
+xlnx-config -q
+```
+
+If everything is ok, it will show this message:
+
+```
+PAC configurations present in the system:
+
+| PAC Cfg                       |Act| zcu104 Assets Directory
+---------------------------------------------------------------------------------------------------------------
+| zcu104-platform-cfg1             |   | /boot/firmware/xlnx-config/test_pac/hwconfig/cfg1/zcu104
+---------------------------------------------------------------------------------------------------------------
+
+* No configuration is currently activated *
+```
 
