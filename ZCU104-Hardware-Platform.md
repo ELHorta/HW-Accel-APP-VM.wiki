@@ -1,3 +1,6 @@
+### Platform Deployment (SNAP) ###
+
+
 The ZCU104 hardware design must be modified to host the accelerators created by the Vitis tool.
 
 It is necessary to create a design that implements a partially reconfigurable area inside the FPGA and the required interfaces to communicate with the microprocessor. 
@@ -8,7 +11,11 @@ Use this Xilinx Tutorial to generate the implementation files:
 
 After running Steps 1 and 2 of the Xilinx Tutorial, the files needed will be available. 
 
-These files must be copied following this folder structure:
+
+### Platform Deployment (SNAP) ###
+There are six files that must be copied to a specific folder structure. Along with these files, a manifest files must also be created.
+
+The folder structure is shown bellow:
 
 ```
 /boot/firmware/xlxn-config/pac/hwconfig 
@@ -22,7 +29,7 @@ These files must be copied following this folder structure:
                                                     └-- bl31.elf
 ```         
 
-If you don't need to customize the hardware platform, a set o files ready to be used can be found here:
+A set o files ready to be used can be found here:
 
 [ZCU104 Platform Files](https://drive.google.com/drive/folders/15MmE8C17n_ZY8ACJh5jjW4K7eWNIAx8c?usp=share_link)
 
@@ -34,9 +41,6 @@ To install this tool, just run:
 ```
 sudo snap install xlnx-config --classic
 ```
-
-
-**Platform Deployment (SNAP)**
 
 This command verifies if the hardware platform is available for deployment:
 
@@ -56,4 +60,25 @@ PAC configurations present in the system:
 
 * No configuration is currently activated *
 ```
+
+The following command activates the hardware platform:
+
+```
+sudo xlnx-config -a  zcu104-platform-cfg
+```
+
+This command issues the following messages:
+
+```
+Activating assets for  zcu104-platform-cfg on the zcu104
+* Generating boot binary /boot/firmware/boot1040.bin...
+* Updating Multi-boot register
+* Updating /var/lib/xlnx-config/active_board with zcu104
+
+* IMPORTANT: Please reboot the system for the changes to take effect.
+```
+
+
+
+
 
