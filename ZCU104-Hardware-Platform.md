@@ -78,6 +78,22 @@ Activating assets for  zcu104-platform-cfg on the zcu104
 * IMPORTANT: Please reboot the system for the changes to take effect.
 ```
 
+After rebooting the system, it is possible to verify if the hardware platform is activated:
+
+```
+xlnx-config -q
+```
+
+It must exhibit the following messages:
+```
+PAC configurations present in the system:
+
+| PAC Cfg                       |Act| zcu104 Assets Directory
+---------------------------------------------------------------------------------------------------------------
+| zcu104-platform-cfg1          | * | /boot/firmware/xlnx-config/test_pac/hwconfig/cfg1/zcu104
+---------------------------------------------------------------------------------------------------------------
+```
+
 
 
 
