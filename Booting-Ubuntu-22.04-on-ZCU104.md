@@ -1,6 +1,6 @@
 The image used to boot Ubuntu 22.04 on the ZCU 104 board is available here:
 
-[ZCU 104 + Ubuntu 22.04](https://drive.google.com/file/d/1g7Jg-5Ato3a2RrceMUtkCQGb31-4OeyH/view?usp=share_link)
+[ZCU104 + Ubuntu 22.04](https://drive.google.com/file/d/1g7Jg-5Ato3a2RrceMUtkCQGb31-4OeyH/view?usp=share_link)
 
 After downloading the image, use a tool such as Balena Etcher, Win32 Disk Imagert, etc., to write the image to the SD Card.
 
@@ -29,7 +29,7 @@ sudo apt install cmake
 sudo apt install tree
 ```
 
-The last step is to verify if Virtualization Technology is enabled, in order to run Firecracker:
+The last step is to verify if Virtualization Technology is enabled in order to run Firecracker:
 ```
 sudo kvm-ok
 ```
