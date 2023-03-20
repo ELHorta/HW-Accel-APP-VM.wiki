@@ -36,8 +36,9 @@ sudo kvm-ok
 
 You must receive the following:
 
-`INFO: /dev/kvm exists
-KVM acceleration can be used`
+`$INFO: /dev/kvm exists`
+
+`$KVM acceleration can be used`
 
 
 You can now proceed to the [vAccel Installation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration)).
