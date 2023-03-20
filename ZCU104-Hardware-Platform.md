@@ -1,4 +1,4 @@
-### Platform Deployment (SNAP) ###
+### Platform Creation ###
 
 
 The ZCU104 hardware design must be modified to host the accelerators created by the Vitis tool.
