@@ -27,6 +27,14 @@ If you don't need to customize the hardware platform, a set o files ready to be 
 [ZCU104 Platform Files](https://drive.google.com/drive/folders/15MmE8C17n_ZY8ACJh5jjW4K7eWNIAx8c?usp=share_link)
 
 
+After copying these files, the xlxn-config snap toll is necessary to load the hardware platform created by the Xilinx Tutorial.
+
+To install this tool, just run:
+
+```
+sudo snap install xlnx-config --classic
+```
+
 
 Platform Deployment (SNAP)
 
