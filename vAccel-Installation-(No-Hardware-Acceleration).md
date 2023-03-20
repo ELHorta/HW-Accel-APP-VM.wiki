@@ -8,12 +8,14 @@ https://github.com/nubificus/vaccel-tutorials
 
 Follow the instructions to install the framework and run Labs 1 to 3
 
-Note LAB 2: You must include these lines at the beginning of the file "vaccel.c", :
-#include <error.h>
-#include <ops/vaccel_ops.h>
+Note LAB 2: You must include these lines at the beginning of the file "vaccel.c":
+
+```#include <error.h>```\
+```#include <ops/vaccel_ops.h>```
+
 
 Note-LAB 3-A: You don't need to clone the reference code if you went through LABs 1 and 2.
-Note-LAB 3-B: During the instalation of OpenCL, if it asks to restart some services, just click on "OK"
+Note-LAB 3-B: During the installation of OpenCL, if it asks to restart some services, just click on "OK"
 Note-LAB 3-C: XRT error message. This happens until you install the Xilinx Hardware Platform (see xxxxxxxx)
 
 
