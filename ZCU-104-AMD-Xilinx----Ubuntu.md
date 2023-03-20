@@ -19,8 +19,7 @@ Username = ubuntu ; password = ubuntu
 
 You will be asked to change the password after the first login.
 
-The last step is to install the required libraries and applications:
-
+The next step is to install the required libraries and applications:
 
 ```
 sudo apt-get update
@@ -30,12 +29,13 @@ sudo apt install cmake
 sudo apt install tree
 ```
 
-
-Verify if Virtualization Technology is enabled
+The last step is to verify if if Virtualization Technology is enabled, in order to run Firecracker:
+```
 sudo kvm-ok
+```
 
 You must receive the following:
 INFO: /dev/kvm exists
 KVM acceleration can be used
 
-
+You can now proceed to the [vAccel Installation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration)).
