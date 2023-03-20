@@ -95,6 +95,10 @@ PAC configurations present in the system:
 ```
 
 
+The board is now ready to run host applications using hardware acceleration.
+
+
+
 
 
 
