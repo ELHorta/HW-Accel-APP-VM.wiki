@@ -10,7 +10,6 @@ After running Steps 1 and 2 of the Xilinx Tutorial, the files needed will be ava
 
 These files must be copied following this folder structure:
 
-
 ```
 /boot/firmware/xlxn-config/pac/hwconfig 
                                      |---- cfg1 ---- manifest.yaml
