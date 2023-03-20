@@ -29,13 +29,16 @@ sudo apt install cmake
 sudo apt install tree
 ```
 
-The last step is to verify if if Virtualization Technology is enabled, in order to run Firecracker:
+The last step is to verify if Virtualization Technology is enabled, in order to run Firecracker:
 ```
 sudo kvm-ok
 ```
 
 You must receive the following:
+
 INFO: /dev/kvm exists
+
 KVM acceleration can be used
+
 
 You can now proceed to the [vAccel Installation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration)).
