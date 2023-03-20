@@ -6,22 +6,29 @@ Use this Xilinx Tutorial to generate the implementation files:
 
 [Xilinx ZCU104 Platform Creation](https://xilinx.github.io/Vitis-Tutorials/2022-1/build/html/docs/Vitis_Platform_Creation/Design_Tutorials/02-Edge-AI-ZCU104/README.html)
 
-After running Steps 1 and 2 of the Xilinx Tutorial, to activate the hardware platform, the 
-Platform Deployment (SNAP)
+After running Steps 1 and 2 of the Xilinx Tutorial, the files needed will be available. 
 
+These files must be copied following this folder structure:
 
-
-[ZCU104 Platform Files](https://drive.google.com/drive/folders/15MmE8C17n_ZY8ACJh5jjW4K7eWNIAx8c?usp=share_link)
-
-
+```
 /boot/firmware/xlxn-config/pac/hwconfig 
                                      |---- cfg1 ---- manifest.yaml
                                              |-- zcu104 ---- 
                                                     |-- bootgen.bif
-                                                    |-- [dpu.xclbin]
-                                                    |-- <fsbl>
-                                                    |-- <bitstream>
-                                                    |   .
-                                                    |   .
-                                                    └-- <other_boot_assets>
-         
+                                                    |-- system.dtb
+                                                    |-- system.bit
+                                                    |-- pmufw.elf
+                                                    |-- fsbl.elf
+                                                    └-- bl31.elf
+```         
+
+If you don't need to customize the hardware platform, a set o files ready to be used can be found here:
+
+[ZCU104 Platform Files](https://drive.google.com/drive/folders/15MmE8C17n_ZY8ACJh5jjW4K7eWNIAx8c?usp=share_link)
+
+
+
+Platform Deployment (SNAP)
+
+
+
