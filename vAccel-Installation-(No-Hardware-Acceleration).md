@@ -1,9 +1,9 @@
-The vAccel Framework installation and first examples are available as a set of lab exercises:
+The vAccel Framework installation and first examples are available as a set of lab exercises.
 
-https://github.com/nubificus/vaccel-tutorials
+For the ZCU104 board, labs one to three must be done in order to install the framework and first examples.
 
 
-The first three labs are the same ones available on the vAccel GitHub and the instructions must be followed without any modifications, observing that:
+These labs are the same ones available on the vAccel GitHub, and the instructions must be followed without any modifications, observing that:
 * LAB 2: You must include these lines at the beginning of the file "vaccel.c":
 
 ```#include <error.h>```\
@@ -15,8 +15,11 @@ The first three labs are the same ones available on the vAccel GitHub and the in
 
 * LAB 3-C: XRT error message. This happens until you install the Xilinx Hardware Platform (see xxxxxxxx)
 
+Here is the GitHub link:
 
-In order to run on the ZCU104 board, it is needed to follow the instructions below.
+https://github.com/nubificus/vaccel-tutorials
+
+Lab 4 on the vAccel website targets an x86 machine. The modified instructions for running the examples on the ZCU104 can be seen on the following paragraphs.
 
 The first step is to define a network interface that will be used to transfer files between the host and the VM:
 
