@@ -8,9 +8,9 @@ The [ZCU104 Board](https://www.xilinx.com/products/boards-and-kits/zcu104.html) 
 
 The tutorial is divided into five parts:
 
-[Booting Ubuntu 22.04](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-AMD-Xilinx----Ubuntu)
+[Booting Ubuntu 22.04](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/Booting-Ubuntu-22.04-on-ZCU104)
 
-[vAccel Installation (No Hardware Acceleration)](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration))
+[vAccel Installation (No Hardware Acceleration)](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/vAccel-Installation-(No-Hardware-Acceleration)))
 
 [Hardware Platform](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU104-Hardware-Platform)
 
