@@ -1,3 +1,6 @@
+### LABs 1~3 (Installation and first examples)
+
+
 The vAccel Framework installation and first examples are available as a set of lab exercises.
 
 For the ZCU104 board, labs one to three must be done in order to install the framework and first examples.
@@ -21,23 +24,28 @@ https://github.com/nubificus/vaccel-tutorials
 
 
 
-### LAB 4 Targetting ARM Processors
+### LAB 4 (Targetting ARM Processors)
 
-Lab 4 on the vAccel website targets an x86 machine. The modified instructions for running the examples on the ZCU104 can be seen on the following paragraphs.
+Lab 4 on the vAccel website targets an x86 machine. The modified instructions for running the examples on the ZCU104 can be seen in the following paragraphs.
+
+First, create a folder to store the Firecracker files and uncompress them:  
+
+```mkdir frcrk_5.0```\
+```cd frcrk_5.0```\
+```wget https://drive.google.com/file/d/1hQF_kHSmi7S_mvXjpHJQGQqhVhG7udmp/view?usp=share_link```\
+```tar -xvf vaccel_aarch64_Release_v0.5.0.tar.gz```
+
+Replace the "rootfs.img" file in "~/frcrk_5.0/share" with this one:  
+[rootfs.img](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation) 
+
+
+
 
 The first step is to define a network interface that will be used to transfer files between the host and the VM:
 
 ```sudo ip tuntap add dev tapTestFc mode tap```\
 ```sudo ip addr add dev tapTestFc 172.42.0.1/24```\
 ```sudo ip link set dev tapTestFc up```
-
-Then, the firecracker binary and 
-
-mkdir frcrk_5.0
-cd frcrk_5.0
-wget https://github.com/cloudkernels/vaccel/releases/download/v0.5.0/vaccel_aarch64_Release.tar.gz
-
-copy rootfs.img available here to ~/frcrk_5.0/share
 
 
 
