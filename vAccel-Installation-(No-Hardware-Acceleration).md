@@ -1,3 +1,8 @@
+The instructions contained here are a summary of the original ones, found at the [vAccel Tutorials](https://github.com/nubificus/vaccel-tutorials).  
+More details can be found at [vAccel Documentation](https://docs.vaccel.org/).
+
+
+
 ### LABs 1~3 (Installation and first examples)
 
 
