@@ -30,10 +30,12 @@ Lab 4 on the vAccel website targets an x86 machine. The modified instructions fo
 
 Create a folder to store the Firecracker files, download and uncompress them:  
 
-```mkdir frcrk_5.0```\
-```cd frcrk_5.0```\
-```wget https://drive.google.com/file/d/1hQF_kHSmi7S_mvXjpHJQGQqhVhG7udmp/view?usp=share_link```\
-```tar -xvf vaccel_aarch64_Release_v0.5.0.tar.gz```
+```
+mkdir frcrk_5.0\
+cd frcrk_5.0\
+wget https://drive.google.com/file/d/1hQF_kHSmi7S_mvXjpHJQGQqhVhG7udmp/view?usp=share_link\
+tar -xvf vaccel_aarch64_Release_v0.5.0.tar.gz
+```
 
 Replace the "rootfs.img" file in "~/frcrk_5.0/share" with this one:  
 [rootfs.img](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104-Hardware-Platform-Creation) 
@@ -43,9 +45,11 @@ Replace the "rootfs.img" file in "~/frcrk_5.0/share" with this one:
 
 The first step is to define a network interface that will be used to transfer files between the host and the VM:
 
-```sudo ip tuntap add dev tapTestFc mode tap```\
-```sudo ip addr add dev tapTestFc 172.42.0.1/24```\
-```sudo ip link set dev tapTestFc up```
+```'
+sudo ip tuntap add dev tapTestFc mode tap\
+sudo ip addr add dev tapTestFc 172.42.0.1/24\
+sudo ip link set dev tapTestFc u
+```
 
 
 
@@ -57,8 +61,10 @@ sudo VACCEL_DEBUG_LEVEL=4 VACCEL_BACKENDS=/home/ubuntu/vaccel-tutorial-code/vacc
 get the agent binary: \
 [vaccert-agent](https://drive.google.com/file/d/10MD12lv-kwPpE9dE5NZRB8wO6XdXo_8c/view?usp=share_link)
 
-Make it executable: \
-```chmod +x vaccelrt-agent```
+Make it executable: 
+```
+chmod +x vaccelrt-agent
+```
 
 Host:
 sudo rm /tmp/vaccel.sock_2048 
