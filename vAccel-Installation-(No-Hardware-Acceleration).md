@@ -27,9 +27,9 @@ Here is the GitHub link:
 
 https://github.com/nubificus/vaccel-tutorials  
 
-
-
-### LAB 4 (Targetting ARM Processors)
+  
+---  
+### LAB 4 (Targeting ARM Processors)
 
 Lab 4 on the vAccel website targets an x86 machine. The modified instructions for running the examples on the ZCU104 can be seen in the following paragraphs.
 
