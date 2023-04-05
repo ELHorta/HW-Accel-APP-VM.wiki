@@ -34,7 +34,7 @@ A set o files ready to be used can be found here:
 [ZCU104 Platform Files](https://drive.google.com/drive/folders/15MmE8C17n_ZY8ACJh5jjW4K7eWNIAx8c?usp=share_link)
 
 
-After copying these files, the xlxn-config snap toll is necessary to load the hardware platform created by the Xilinx Tutorial.
+After copying these files, the xlxn-config snap tool is necessary to load the hardware platform created by the Xilinx Tutorial.
 
 To install this tool, just run:
 
@@ -64,7 +64,7 @@ PAC configurations present in the system:
 The following command activates the hardware platform:
 
 ```
-sudo xlnx-config -a  zcu104-platform-cfg
+sudo xlnx-config -a  zcu104-platform-cfg1
 ```
 
 This command issues the following messages:
