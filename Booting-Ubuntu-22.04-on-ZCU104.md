@@ -41,4 +41,4 @@ You must receive the following:
 
 
 
-You can now proceed to the [vAccel Installation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/ZCU-104---vAccel-(No-HW-Acceleration)).
+You can now proceed to the [vAccel Installation](https://github.com/ELHorta/VM-Migration-With-Hardware-Acceleration/wiki/vAccel-Installation-(No-Hardware-Acceleration))).
