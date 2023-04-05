@@ -28,7 +28,7 @@ https://github.com/nubificus/vaccel-tutorials
 
 Lab 4 on the vAccel website targets an x86 machine. The modified instructions for running the examples on the ZCU104 can be seen in the following paragraphs.
 
-First, create a folder to store the Firecracker files and uncompress them:  
+Create a folder to store the Firecracker files, download and uncompress them:  
 
 ```mkdir frcrk_5.0```\
 ```cd frcrk_5.0```\
