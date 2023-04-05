@@ -55,8 +55,11 @@ sudo VACCEL_DEBUG_LEVEL=4 VACCEL_BACKENDS=/home/ubuntu/vaccel-tutorial-code/vacc
 
 
 get the agent binary:
-wget https://s3.nbfc.io/nbfc-assets/github/vaccelrt/agent/main/aarch64/release/vaccelrt-agent
-chmod +x vaccelrt-agent
+[vaccert-agent](https://drive.google.com/file/d/10MD12lv-kwPpE9dE5NZRB8wO6XdXo_8c/view?usp=share_link)
+
+Make it executable:
+* 
+```chmod +x vaccelrt-agent```
 
 Host:
 sudo rm /tmp/vaccel.sock_2048 
