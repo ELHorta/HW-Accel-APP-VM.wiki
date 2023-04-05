@@ -54,10 +54,10 @@ sudo VACCEL_DEBUG_LEVEL=4 VACCEL_BACKENDS=/home/ubuntu/vaccel-tutorial-code/vacc
 
 
 
-get the agent binary: 
+get the agent binary: \
 [vaccert-agent](https://drive.google.com/file/d/10MD12lv-kwPpE9dE5NZRB8wO6XdXo_8c/view?usp=share_link)
 
-Make it executable: 
+Make it executable: \
 ```chmod +x vaccelrt-agent```
 
 Host:
